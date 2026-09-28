@@ -30,7 +30,7 @@
 | [`adaptive-optical-modulation-ai`](https://github.com/whaiman/adaptive-optical-modulation-ai) | This repository contains the reference implementation of the Adaptive Optical Modulation method | - |
 | [`public-appeal-service`](https://github.com/whaiman/public-appeal-service) | A REST API for managing citizen appeals to government agencies - with AI-powered classification, role-based access control, and Redis caching. | `TypeScript` |
 | [`ping-pong-protocol`](https://github.com/whaiman/ping-pong-protocol) | Lightweight LAN discovery and secure communication protocol based on a ping–pong handshake | - |
-| [`cache-store`](https://github.com/whaiman/cache-store) | A minimal in-memory TCP key–value cache with TTL, binary protocol and event loop. | - |
+| [`pith`](https://github.com/whaiman/pith) | A minimal in-memory TCP key–value cache with TTL, binary protocol and event loop. | `Python` |
 <!-- AUTO: active-repos:END -->
 
 ---
