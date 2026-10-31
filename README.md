@@ -25,7 +25,7 @@
 <!-- AUTO: active-repos:START -->
 | Project | Description | Language |
 | ------- | ----------- | -------- |
-| [`remote-compiler`](https://github.com/whaiman/remote-compiler) | Lightweight secure remote C/C++ compiler with end-to-end encryption for offloading builds from resource-constrained devices to powerful servers | `Python` |
+| [`errand`](https://github.com/whaiman/errand) | Lightweight secure remote C/C++ compiler with end-to-end encryption for offloading builds from resource-constrained devices to powerful servers | `Python` |
 | [`typecore`](https://github.com/whaiman/typecore) | Header-only C++17 library for automatic runtime type detection from strings | `C++` |
 | [`adaptive-optical-modulation-ai`](https://github.com/whaiman/adaptive-optical-modulation-ai) | This repository contains the reference implementation of the Adaptive Optical Modulation method | - |
 | [`public-appeal-service`](https://github.com/whaiman/public-appeal-service) | A REST API for managing citizen appeals to government agencies - with AI-powered classification, role-based access control, and Redis caching. | `TypeScript` |
